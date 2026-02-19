@@ -1,0 +1,72 @@
+/* src/components/common/Modal.css */
+
+/* Dark background overlay that covers the entire screen */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+/* The actual white box containing the form */
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 650px;
+    /* Prevents the form from being too wide */
+    max-height: 90vh;
+    /* Keeps the modal within the browser window */
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    /* Ensures the header stays at the top */
+}
+
+/* Scrollable area for the form fields */
+.modal-body {
+    padding: 1.5rem;
+    overflow-y: auto;
+    /* Adds the scrollbar when content exceeds max-height */
+}
+
+/* Style for the two-column grid rows used in ManageSchedules */
+.formRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Header styling */
+.modal-header {
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #333;
+}
+
+/* Footer for buttons */
+.modalActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+    margin-top: 1rem;
+}
